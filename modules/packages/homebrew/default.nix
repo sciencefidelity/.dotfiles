@@ -22,6 +22,7 @@
       "android-studio"
       "brave-browser"
       "caido"
+      "chatgpt"
       "claude"
       "discord"
       "figma"

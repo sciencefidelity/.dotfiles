@@ -11,7 +11,7 @@ in
       (stdenv.mkDerivation {
         name = "monolisa";
         src = fetchGit {
-          url = "git@github.com:${org}/fonts.git";
+          url = "ssh://git@github.com/sciencefidelity/fonts.git";
           ref = "main";
           rev = "e93e98eccd9eee0e7eb42ee6dfa16d03cfe208ad";
           allRefs = true;

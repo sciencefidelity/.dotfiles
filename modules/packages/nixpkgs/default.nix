@@ -4,6 +4,7 @@
   home = {
     packages = with pkgs; [
       bc
+      codex
       fd
       jq
       lf

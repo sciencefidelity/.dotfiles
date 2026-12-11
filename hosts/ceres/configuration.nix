@@ -58,6 +58,9 @@ in
         "com.apple.springing.delay" = 0.5;
         "com.apple.trackpad.scaling" = 1.5;
         "com.apple.keyboard.fnState" = false;
+        ApplePressAndHoldEnabled = false;
+        AppleShowScrollBars = "WhenScrolling";
+        AppleSpacesSwitchOnActivate = false;
       };
 
       dock = {

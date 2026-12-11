@@ -34,6 +34,7 @@
           "manipulate_caps_lock_led": false
         },
         {
+          "disable_built_in_keyboard_if_exists": true,
           "fn_function_keys": [
             {
               "from": { "key_code": "f1" },
@@ -89,19 +90,10 @@
             "product_id": 402,
             "vendor_id": 1241
           },
-          "manipulate_caps_lock_led": false,
           "simple_modifications": [
-            {
-              "from": { "key_code": "(number:207)" },
-              "to": [{ "key_code": "caps_lock" }]
-            },
             {
               "from": { "key_code": "end" },
               "to": [{ "key_code": "vk_none" }]
-            },
-            {
-              "from": { "key_code": "grave_accent_and_tilde" },
-              "to": [{ "key_code": "non_us_backslash" }]
             },
             {
               "from": { "key_code": "home" },
@@ -134,23 +126,6 @@
           ]
         },
         {
-          "identifiers": {
-            "is_keyboard": true,
-            "is_pointing_device": true,
-            "product_id": 45915,
-            "vendor_id": 1133
-          },
-          "ignore": false
-        },
-        {
-          "disable_built_in_keyboard_if_exists": true,
-          "identifiers": {
-            "is_keyboard": true,
-            "product_id": 45890,
-            "vendor_id": 1133
-          }
-        },
-        {
           "disable_built_in_keyboard_if_exists": true,
           "identifiers": {
             "is_keyboard": true,
@@ -166,8 +141,34 @@
             "is_pointing_device": true,
             "product_id": 12870,
             "vendor_id": 6645
+          }
+        },
+        {
+          "disable_built_in_keyboard_if_exists": true,
+          "identifiers": {
+            "is_keyboard": true,
+            "is_pointing_device": true,
+            "product_id": 2704,
+            "vendor_id": 13364
+          }
+        },
+        {
+          "disable_built_in_keyboard_if_exists": true,
+          "identifiers": {
+            "is_keyboard": true,
+            "product_id": 2704,
+            "vendor_id": 13364
           },
-          "ignore": false
+          "ignore": true
+        },
+        {
+          "disable_built_in_keyboard_if_exists": true,
+          "identifiers": {
+            "is_keyboard": true,
+            "product_id": 12885,
+            "vendor_id": 6645
+          },
+          "ignore": true
         }
       ],
       "fn_function_keys": [
